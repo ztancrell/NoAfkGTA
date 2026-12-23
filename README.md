@@ -1,5 +1,7 @@
 NoAfkGTA
 
+> *By hand, AI-improved*: I wrote this by hand, then used AI to improve it. [My other projects and their tags](https://github.com/ztancrell)
+
 Description:
 
 This simple AutoHotkey script prevents GTA V Online AFK kick by running your character in a circle (A / D) on an interval.
